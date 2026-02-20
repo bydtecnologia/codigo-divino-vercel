@@ -11,7 +11,7 @@ const faqs = [
   },
   {
     q: "¿En qué formato está el material?",
-    a: "Los 5 volúmenes y los bonos son archivos digitales en formato PDF de alta calidad. Puedes leerlos en tu celular, tablet, computadora o imprimirlos si lo prefieres.",
+    a: "La colección completa y los extras están disponibles en formato PDF de alta calidad. Puedes leerlos en tu móvil, tableta u ordenador, o imprimirlos si lo prefieres.",
   },
   {
     q: "¿El acceso realmente es vitalicio?",

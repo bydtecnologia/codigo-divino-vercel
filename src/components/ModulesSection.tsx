@@ -1,40 +1,40 @@
-import vol1 from "@/assets/vol1-pentateuco.png";
-import vol2 from "@/assets/vol2-historicos.png";
-import vol3 from "@/assets/vol3-poeticos.png";
-import vol4 from "@/assets/vol4-mayores.png";
-import vol5 from "@/assets/vol5-menores.png";
+import vol1 from "@/assets/vol1-pentateuco.avif";
+import vol2 from "@/assets/vol2-historicos.avif";
+import vol3 from "@/assets/vol3-poeticos.avif";
+import vol4 from "@/assets/vol4-mayores.avif";
+import vol5 from "@/assets/vol5-menores.avif";
 import { HOTMART_LINK } from "./HeroSection";
 
 const modules = [
   {
     img: vol1,
-    volume: "Volumen 1",
-    title: "El Pentateuco",
-    desc: "Génesis, Éxodo, Levítico, Números y Deuteronomio. Los fundamentos de la fe y el pacto de Dios con la humanidad.",
+    volume: "artículo 1",
+    title: "170 BOSQUEJOS DE JOSUE",
+    desc: "Una guía espiritual para comprender las profundas enseñanzas del libro de Josué, con aplicaciones prácticas para la vida cristiana contemporánea.",
   },
   {
     img: vol2,
-    volume: "Volumen 2",
-    title: "Libros Históricos",
-    desc: "Josué, Jueces, Rut, Samuel, Reyes y Crónicas. El relato épico del pueblo de Dios en la tierra prometida.",
+    volume: "artículo 2",
+    title: "30 Días de Oración con Versículos del Pentateuco",
+    desc: "Un viaje espiritual de 30 días para fortalecer tu vida de oración a través de las verdades eternas reveladas en los primeros cinco libros de la Biblia.",
   },
   {
     img: vol3,
-    volume: "Volumen 3",
-    title: "Libros Poéticos",
-    desc: "Job, Salmos, Proverbios, Eclesiastés y Cantar de los Cantares. La sabiduría y la adoración en toda su belleza.",
+    volume: "artículo 3",
+    title: "ÉXODO EXPLICADO VERSÍCULO POR VERSÍCULO",
+    desc: "Una guía devocional y espiritual que explora el segundo libro del Pentateuco, mostrando cómo Dios libera a su pueblo de la esclavitud hacia la libertad en su propósito divino.",
   },
   {
     img: vol4,
-    volume: "Volumen 4",
-    title: "Profetas Mayores",
-    desc: "Isaías, Jeremías, Lamentaciones, Ezequiel y Daniel. Las grandes visiones y el mensaje del Mesías.",
+    volume: "artículo 4",
+    title: "GÉNESIS EXPLICADO VERSÍCULO POR VERSÍCULO",
+    desc: "Una guía devocional para comprender el primer libro de la Biblia con profundidad espiritual y aplicación práctica para cada versículo.",
   },
   {
     img: vol5,
-    volume: "Volumen 5",
-    title: "Profetas Menores",
-    desc: "Oseas, Joel, Amós, Abdías y los 8 profetas restantes. Mensajes poderosos para los tiempos actuales.",
+    volume: "artículo 5",
+    title: "LEVÍTICO EXPLICADO VERSÍCULO POR VERSÍCULO",
+    desc: "Una guía devocional para comprender las enseñanzas espirituales del tercer libro de Moisés",
   },
 ];
 
@@ -47,7 +47,7 @@ const ModulesSection = () => {
             ✝ Lo que recibes
           </p>
           <h2 className="font-display text-3xl md:text-4xl font-bold text-foreground mb-4">
-            Los <span className="gold-gradient-text">5 Volúmenes</span> Completos
+            Recibirás una biblioteca espiritual completa, <span className="gold-gradient-text"> compuesta por estudios visuales</span> devocionales y explicaciones versículo por versículo de los principales libros de la Biblia:
           </h2>
           <div className="gold-divider mx-auto" />
         </div>
@@ -86,8 +86,8 @@ const ModulesSection = () => {
             <h3 className="font-display text-xl font-bold gold-gradient-text mb-3">
               ¡Todo por un precio increíble!
             </h3>
-            <p className="font-body text-dark-foreground/70 text-sm mb-6 leading-relaxed">
-              Accede a los 5 volúmenes completos más todos los bonos exclusivos.
+            <p className="font-body text-sm text-muted-foreground leading-relaxed">
+              Accede a la colección completa, además de todos los bonus exclusivos..
             </p>
             <a
               href={HOTMART_LINK}

@@ -1,4 +1,4 @@
-import heroMockup from "@/assets/hero-mockup.png";
+import heroMockup from "@/assets/hero-mockup.avif";
 import { HOTMART_LINK } from "./HeroSection";
 
 const OfferSection = () => {
@@ -42,13 +42,16 @@ const OfferSection = () => {
                     Todo lo que recibes hoy:
                   </p>
                   {[
-                    "✓ Vol. 1 — El Pentateuco",
-                    "✓ Vol. 2 — Libros Históricos",
-                    "✓ Vol. 3 — Libros Poéticos",
-                    "✓ Vol. 4 — Profetas Mayores",
-                    "✓ Vol. 5 — Profetas Menores",
-                    "✓ Bono: Guía de Oración Diaria",
-                    "✓ Bono: Mapa Cronológico Bíblico",
+                    "✓ artículo. 1 — 170 Bosquejos de Josue",
+                    "✓ artículo. 2 — 30 Días de Oración con Versículos del Pentateuco",
+                    "✓ artículo. 3 — Éxodo explicado versículo por versículo",
+                    "✓ artículo. 4 — Génesis explicado versículo por versículo",
+                    "✓ artículo. 5 — Levítico explicado versículo por versículo",
+                    "✓ Bono: Historias Bíblicas para toda la familia",
+                    "✓ Bono: Los 10 Mandamientos: Historia y Aplicación Espiritual",
+                    "✓ Bono: Devocionales de Poder: 30 días para profundizar tu fe",
+                    "✓ Bono: Los Milagros de Jesús",
+                    "✓ Bono: Manual de Interpretación Bíblica para Principiantes",
                     "✓ Acceso Vitalicio Inmediato",
                   ].map((item) => (
                     <p
@@ -69,13 +72,13 @@ const OfferSection = () => {
                   Valor total del paquete
                 </p>
                 <p className="font-display text-2xl price-anchor font-bold mb-2">
-                  De: $97,00
+                  De: $19,00
                 </p>
                 <p className="font-body text-muted-foreground text-sm mb-1">
                   Por solo hoy:
                 </p>
                 <p className="font-display text-5xl font-bold gold-gradient-text leading-none mb-1">
-                  $27
+                  $9,90
                 </p>
                 <p className="font-body text-xs text-muted-foreground">
                   Pago único · Sin mensualidades

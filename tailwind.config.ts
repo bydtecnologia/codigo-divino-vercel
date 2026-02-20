@@ -62,7 +62,7 @@ export default {
           foreground: "hsl(0 0% 100%)",
         },
         dark: {
-          DEFAULT: "hsl(25 45% 10%)",
+          DEFAULT: "hsl(0 0% 100%)",
           foreground: "hsl(36 45% 92%)",
         },
         sidebar: {

@@ -1,4 +1,4 @@
-import heroMockup from "@/assets/hero-mockup.png";
+import heroMockup from "@/assets/hero-mockup.avif";
 
 const HOTMART_LINK = "https://pay.hotmart.com/L104512800K?checkoutMode=10";
 
@@ -40,7 +40,7 @@ const HeroSection = () => {
             <p className="font-body text-dark-foreground/75 text-lg leading-relaxed mb-6 max-w-xl mx-auto lg:mx-0">
               El método más completo para estudiar toda la Biblia con orden,
               profundidad y claridad — desde el Génesis hasta el Apocalipsis.
-              <strong className="text-primary"> 5 volúmenes</strong> que
+              <strong className="text-primary"> Colección Completa</strong> que
               transformarán tu fe para siempre.
             </p>
 

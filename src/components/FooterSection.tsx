@@ -23,7 +23,7 @@ const FooterSection = () => {
 
         <div className="border-t border-primary/20 pt-6">
           <p className="font-body text-dark-foreground/40 text-xs">
-            © 2025 Código Divino. Todos los derechos reservados.{" "}
+            © 2026 Código Divino. Todos los derechos reservados.{" "}
             <span className="mx-2">·</span>
             Este sitio no está afiliado a ninguna iglesia ni denominación.
             <span className="mx-2">·</span>

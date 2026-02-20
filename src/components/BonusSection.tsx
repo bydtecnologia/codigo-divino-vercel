@@ -1,19 +1,40 @@
-import bonusOracion from "@/assets/bonus-oracion.png";
-import bonusMapa from "@/assets/bonus-mapa.png";
+import bonusOracion from "@/assets/bonus-oracion.avif";
+import bonusMapa from "@/assets/bonus-mapa.avif";
+import bonusDevocional from "@/assets/bonus-devocional.avif";
+import bonusMilagros from "@/assets/bonus-milagros.avif";
+import bonusManual from "@/assets/bonus-manual.avif";
 import { HOTMART_LINK } from "./HeroSection";
 
 const bonuses = [
   {
     img: bonusOracion,
-    title: "Guía de Oración Diaria",
-    desc: "30 días de oraciones bíblicas estructuradas para fortalecer tu vida devocional y conectar con Dios cada mañana.",
-    value: "$27",
+    title: "Historias Bíblicas para toda la familia",
+    desc: "Este recurso educativo ofrece una colección de historias bíblicas impactantes, narradas de forma clara y edificante, perfectas para compartir en familia. Cada relato incluye enseñanzas espirituales y aplicaciones prácticas que nutren la fe y fortalecen los valores cristianos en el hogar.",
+    value: "$9,90",
   },
   {
     img: bonusMapa,
-    title: "Mapa Cronológico Bíblico",
-    desc: "Línea de tiempo visual completa de todos los eventos bíblicos. Entiende el contexto histórico de cada libro al instante.",
-    value: "$19",
+    title: "Los 10 Mandamientos: Historia y Aplicación Espiritual",
+    desc: "Una guía espiritual para comprender y aplicar los preceptos divinos en nuestra vida cotidiana.",
+    value: "$9,90",
+  },
+  {
+    img: bonusDevocional,
+    title: "Devocionales de Poder: 30 días para profundizar tu fe",
+    desc: "Un viaje de 30 días para transformar tu vida espiritual y fortalecer tu conexión con Dios a través de la reflexión, la oración y la aplicación diaria de Su Palabra.",
+    value: "$9,90",
+  },
+  {
+    img: bonusMilagros,
+    title: "Los Milagros de Jesús",
+    desc: "Este recorrido por los milagros del Señor nos invita a contemplar el poder divino manifestado a través de Cristo, renovando nuestra fe y esperanza en el Dios que sigue obrando maravillas en nuestras vidas.",
+    value: "$9,90",
+  },
+  {
+    img: bonusManual,
+    title: "Manual de Interpretación Bíblica para Principiantes",
+    desc: "Una guía clara y accesible para interpretar correctamente las Escrituras con fundamentos espirituales sólidos.",
+    value: "$9,90",
   },
 ];
 
