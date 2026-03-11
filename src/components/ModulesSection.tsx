@@ -62,7 +62,7 @@ const ModulesSection = () => {
                 <img
                   src={mod.img}
                   alt={mod.title}
-                  className="w-36 h-36 object-contain drop-shadow-xl group-hover:scale-105 transition-transform duration-300"
+                  className="w-46 h-46 object-contain drop-shadow-x0 group-hover:scale-105 transition-transform duration-300"
                   loading="lazy"
                 />
               </div>

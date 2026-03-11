@@ -70,7 +70,7 @@ const BonusSection = () => {
                 <img
                   src={bonus.img}
                   alt={bonus.title}
-                  className="w-32 h-32 object-contain drop-shadow-xl"
+                  className="w-46 h-46 object-contain drop-shadow-x0"
                   loading="lazy"
                 />
               </div>
