@@ -78,7 +78,7 @@ const OfferSection = () => {
                   Por solo hoy:
                 </p>
                 <p className="font-display text-5xl font-bold gold-gradient-text leading-none mb-1">
-                  $9,00
+                  $7,70
                 </p>
                 <p className="font-body text-xs text-muted-foreground">
                   Pago único · Sin mensualidades
